@@ -53,7 +53,8 @@
 		],
 		"licenseInformation": {
 			"type": "free",
-			"license": "MIT"
+			"license": "MIT",
+			"link": "https://opensource.org/license/mit"
 		},
 		"platform": "Javascript/Node.js",
 		"icon": "sun2000-ems.png",
